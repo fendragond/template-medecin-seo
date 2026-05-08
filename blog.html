@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Médecine Esthétique Casablanca | Dr Yousra El Khadri</title>
+<meta name="description" content="Conseils, expertise et actualités en médecine esthétique par Dr Yousra El Khadri à Casablanca. Botox, filler, anti-âge, laser : tout ce que vous devez savoir.">
+<link rel="canonical" href="https://dryousra.ma/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog Médecine Esthétique | Dr Yousra El Khadri Casablanca">
+<meta property="og:description" content="Conseils, expertise et actualités en médecine esthétique par Dr Yousra El Khadri à Casablanca.">
+<meta property="og:url" content="https://dryousra.ma/blog.html">
+<meta property="og:image" content="https://dryousra.ma/images/dr-yousra-elkhadri.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Blog Dr Yousra El Khadri — Médecine Esthétique",
+  "description": "Conseils, expertise et actualités en médecine esthétique à Casablanca par Dr Yousra El Khadri.",
+  "url": "https://dryousra.ma/blog.html",
+  "inLanguage": "fr",
+  "author": {
+    "@type": "Physician",
+    "name": "Dr Yousra El Khadri",
+    "url": "https://dryousra.ma",
+    "telephone": "+212660148108",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "117 Angle Boulevard 2 Mars, Rue de Rome, Résidence EL HAYAT, 3ème étage",
+      "addressLocality": "Casablanca",
+      "addressCountry": "MA"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Dr Yousra El Khadri - Médecine Esthétique",
+    "url": "https://dryousra.ma",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://dryousra.ma/images/logo.png"
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- BLOG HERO -->
+<section class="blog-hero">
+<div class="blog-hero-inner rv">
+<div class="sl">Blog & Conseils</div>
+<h1 class="st">Conseils & <em>Expertise</em></h1>
+<p class="ss">Conseils, expertise et actualités en médecine esthétique par Dr Yousra El Khadri</p>
+</div>
+</section>
+
+<!-- FILTERS -->
+<div class="blog-filters-wrap">
+<div class="blog-filters">
+<button class="bf-btn active" data-cat="tous">Tous</button>
+<button class="bf-btn" data-cat="injections">Injections</button>
+<button class="bf-btn" data-cat="anti-age">Anti-âge & Rajeunissement</button>
+<button class="bf-btn" data-cat="laser">Laser & Corrections</button>
+</div>
+</div>
+
+<!-- ARTICLES GRID -->
+<section class="sec sec-w blog-grid-sec">
+<div class="blog-grid">
+
+<!-- Article #1 — Pilier Injections Casablanca -->
+<a href="blog/injections-esthetiques-casablanca-guide.html" class="blog-card rv" data-cat="injections" data-category="injections">
+  <div class="blog-card-img">
+    <img
+      src="blog/images/salon-attente-cabinet-dr-yousra-elkhadri-casablanca.png"
+      alt="Guide complet des injections esthétiques à Casablanca - cabinet Dr Yousra El Khadri"
+      width="768"
+      height="1344"
+      loading="lazy"
+    >
+  </div>
+  <div class="blog-card-body">
+    <span class="blog-badge injections">Injections</span>
+    <span class="blog-badge blog-badge-pilier">Guide complet</span>
+    <h3>Injections esthétiques à Casablanca : guide complet 2026</h3>
+    <p>Botox, fillers, stimulateurs de collagène, skin boosters : panorama complet de toutes les solutions d'injection disponibles à Casablanca.</p>
+    <div class="blog-card-meta">
+      <span>6 mai 2026 · 12 min de lecture</span>
+      <span class="blog-card-read">Lire la suite →</span>
+    </div>
+  </div>
+</a>
+
+<!-- Article #2 — Botox front Casablanca -->
+<a href="blog/botox-front-casablanca.html" class="blog-card rv" data-cat="injections" data-category="injections">
+  <div class="blog-card-img">
+    <img
+      src="blog/images/cabinet-bureau-dr-yousra-elkhadri-casablanca.jpeg"
+      alt="Article botox front à Casablanca - cabinet Dr Yousra El Khadri"
+      width="720"
+      height="1280"
+      loading="lazy"
+    >
+  </div>
+  <div class="blog-card-body">
+    <span class="blog-badge injections">Injections</span>
+    <h3>Botox du front à Casablanca : zones traitées, prix et durée des effets</h3>
+    <p>Rides horizontales, ride du lion, botox préventif : tout ce que vous devez savoir sur le botox du front à Casablanca avant votre consultation.</p>
+    <div class="blog-card-meta">
+      <span>5 mai 2026 · 6 min de lecture</span>
+      <span class="blog-card-read">Lire la suite →</span>
+    </div>
+  </div>
+</a>
+
+</div>
+</section>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.bf-btn');
+  var grid = document.querySelector('.blog-grid');
+
+  function getCards() {
+    return Array.from(grid.querySelectorAll('.blog-card'));
+  }
+
+  function getOrCreateEmptyMsg() {
+    var el = grid.querySelector('.blog-filter-empty');
+    if (!el) {
+      el = document.createElement('p');
+      el.className = 'blog-filter-empty';
+      el.textContent = 'Aucun article dans cette catégorie pour le moment.';
+    }
+    return el;
+  }
+
+  function filterCards(cat) {
+    var cards = getCards();
+    var visible = 0;
+
+    cards.forEach(function (card) {
+      var match = cat === 'tous' || card.dataset.category === cat;
+      card.style.opacity = '0';
+      card.style.transition = 'opacity .25s';
+      if (match) {
+        card.style.display = '';
+        visible++;
+        setTimeout(function () { card.style.opacity = '1'; }, 20);
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    var empty = grid.querySelector('.blog-filter-empty');
+    if (visible === 0) {
+      var msg = getOrCreateEmptyMsg();
+      if (!grid.contains(msg)) grid.appendChild(msg);
+    } else if (empty) {
+      empty.remove();
+    }
+  }
+
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      filterCards(btn.dataset.cat);
+    });
+  });
+})();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
